@@ -1,0 +1,7 @@
+# Core dependencies for Québec ER snapshot and query scripts
+requests>=2.0.0
+beautifulsoup4>=4.0.0
+
+# Optional dependencies for Databricks agent packaging and deployment
+mlflow>=2.0.0
+databricks>=0.0.0
